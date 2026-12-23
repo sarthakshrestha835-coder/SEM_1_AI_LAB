@@ -1,0 +1,2 @@
+# SEM_1_AI_LAB
+LAB
